@@ -1,4 +1,4 @@
-([@JaiminPan](http://weibo.com/Jaimin)版权所有，转载请保留出处)
+([@JaiminPan](http://weibo.com/JaiminPan)版权所有，转载请保留出处)
 
 ##Overview
   Git点点滴滴
