@@ -1,4 +1,4 @@
-版本：V3.1 2014-3-36 [From](https://github.com/springside/springside4/wiki/Redis)，针对Redis 2.8版。
+版本：V3.1 2014-3-36 [From Origin](https://github.com/springside/springside4/wiki/Redis)，针对Redis 2.8版。
 
 ## 1. Overview
 ### 1.1 资料
