@@ -10,4 +10,4 @@ As the title
  [Redis Note](wiki/Redis)
 
 ###Tools
-* [Git](wiki/Git),
+* [Git](wiki/Git)
