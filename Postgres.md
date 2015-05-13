@@ -1,7 +1,15 @@
-#Postgres
+# Postgres
+## Postgre-XC
+* [Postgres-XC Old Website](http://sourceforge.net/projects/postgres-xc/)
+* [Postgres-XC Now](https://github.com/postgres-x2)
 
-###Postgre-XC
-
-[Postgres-XC Old Website](http://sourceforge.net/projects/postgres-xc/)
-
-[Postgres-XC Now](https://github.com/postgres-x2)
+### Introduce
+PostgreSQL-XC 最大的特性就是提供多主(multi-master ) 数据同步以及读写( read/write ) 的可靠性。
+具体特性
+* PostgreSQL-XC 可以提供多个主节点同时处理来自应用端发出的 SQL 语句，这些节点称为 master
+       节点，但在 PostgreSQL-XC 中称为 "coordinator"。这点和一些Proxy也比较相似。
+* PostgreSQL-XC 可以提供多个 masters 节点。
+* 任何一个 master 节点都有全局数据库视图，也就是说当任一台 master 接收 update 语句时，在另外的
+        master 节点可以迅速地看到。
+* 表可以以 replicated 或者 distributed 方式分布式存储，并且这对应用来说是透明的。
+* PostgreSQL-XC 可以提供统一全局的数据库视图。这样就保证了读一致性 Consistency
