@@ -6,6 +6,9 @@ As the title
 * [Old Records](http://blog.sina.com.cn/jaiminpan)
 * jaimin.pan@gmail.com
 
+## DBMS
+ [Postgres Note](wiki/Postgres)
+
 ## NoSQL
  [Redis Note](wiki/Redis)
 
