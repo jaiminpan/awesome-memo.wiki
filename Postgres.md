@@ -12,4 +12,9 @@ PostgreSQL-XC 最大的特性就是提供多主(multi-master ) 数据同步以�
 * 任何一个 master 节点都有全局数据库视图，也就是说当任一台 master 接收 update 语句时，在另外的
         master 节点可以迅速地看到。
 * 表可以以 replicated 或者 distributed 方式分布式存储，并且这对应用来说是透明的。
-* PostgreSQL-XC 可以提供统一全局的数据库视图。这样就保证了读一致性 Consistency
+* PostgreSQL-XC 可以提供统一全局的数据库视图。这样就保证了读一致性 Consistency。
+
+![pgxc example](http://www.opensourceforu.com/wp-content/uploads/2012/01/postgres-xc-01-590x479.png)
+
+### reference
+ [postgres-xc-database-clustering-solution](http://www.opensourceforu.com/2012/01/postgres-xc-database-clustering-solution/)
