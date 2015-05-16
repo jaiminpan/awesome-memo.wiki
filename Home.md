@@ -2,7 +2,7 @@
 As the title
 
 ## About Me
-* [My WeiBo](http://www.weibo.com/jaiminpan) 
+* [My weibo](http://www.weibo.com/jaiminpan) 
 * [Old Records](http://blog.sina.com.cn/jaiminpan)
 * jaimin.pan@gmail.com
 
