@@ -7,7 +7,8 @@ As the title
 * jaimin.pan@gmail.com
 
 ## DBMS
- [Postgres Note](wiki/Postgres)
+ [PostgreSQ](wiki/Postgres)
+ [InfoBright](wiki/InfoBrightIntro)
 
 ## NoSQL
  [Redis Note](wiki/Redis)
