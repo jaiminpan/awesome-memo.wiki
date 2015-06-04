@@ -2,6 +2,7 @@
 
 ##Overview
   Git点点滴滴
+ [关于git-rebase](http://blog.yorkxin.org/posts/2011/07/29/git-rebase/)
 
 ## Tools
 貌似SmartGit最美观最好用，但License始终是个问题，只有非商业软件才能免费用。
