@@ -1,4 +1,7 @@
 # Postgres
+
+[[PostgreSQL运行在CentOS时需要修改的操作系统配置|postgres_config]]
+
 ## Postgre-XC
 * [Postgres-XC Old Website](http://sourceforge.net/projects/postgres-xc/)
 * [Postgres-XC Now](https://github.com/postgres-x2)
