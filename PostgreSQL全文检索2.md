@@ -1,4 +1,7 @@
 # PostgreSQL全文检索
+从PostgreSQL 8.3自带支持全文检索功能，在之前的版本中需要安装配置tsearch2才能使用。
+* [[PostgreSQL全文检索1|PostgreSQL全文检索1]]
+* [[PostgreSQL全文检索2|PostgreSQL全文检索2]]
 
 ## 4. 自动更新处理的触发器(Triggers for Automatic Updates)
 在我们作全文检索的时候，当我们使用单独的列来存储索引文件的时候，我们一定需要创建一个触发器，当涉及索引字段的其他列的内容改变的时候，索引文件也要相应的改变，postgre提供两个触发器可以实现该功能，也可以自定义触发器。
