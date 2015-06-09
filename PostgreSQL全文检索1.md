@@ -1,5 +1,7 @@
 # PostgreSQL全文检索
 从PostgreSQL 8.3自带支持全文检索功能，在之前的版本中需要安装配置tsearch2才能使用。
+* [[PostgreSQL全文检索1|PostgreSQL全文检索1]]
+* [[PostgreSQL全文检索2|PostgreSQL全文检索2]]
 
 ## 1. 全文检索类型(Text Search Types)
 postgreSQL设计支持全文检索，提供两个数据类型（tsvector,tsquery），并且通过动态检索自然语言文档的集合，定位到最匹配的查询结果。
