@@ -1,6 +1,6 @@
 # PostgreSQL全文检索
 
-## 3. 自动更新处理的触发器(Triggers for Automatic Updates)
+## 4. 自动更新处理的触发器(Triggers for Automatic Updates)
 在我们作全文检索的时候，当我们使用单独的列来存储索引文件的时候，我们一定需要创建一个触发器，当涉及索引字段的其他列的内容改变的时候，索引文件也要相应的改变，postgre提供两个触发器可以实现该功能，也可以自定义触发器。
 
 这两个触发器的为：
@@ -56,7 +56,7 @@
 	CREATE TRIGGER tsvectorupdate BEFORE INSERT OR UPDATE
 	ON messages FOR EACH ROW EXECUTE PROCEDURE messages_trigger();
 
-## 4. 索引统计函数
+## 5. 索引统计函数
 
 	ts_stat(sqlquery text, [ weights text, ] OUT word text, OUT ndoc integer, OUT nentry integer)
 返回的是统计的纪录
@@ -80,7 +80,7 @@
 	  body     1      1
 上面可以看到，通过ts_stat函数就可以看到索引列中的分词的情况。
 
-## 5. 词典(Dictionaries)
+## 6. 词典(Dictionaries)
 
 词典就是被用来过滤掉一些不被关注的词（在检索的时候），并且对词句规格化，是为了相同的词在不同的来源的文档中可以被匹配。一个成功分词（格式化的）的词称为词条。除了能提高检索的质量外，分词的规格化，过滤词，还能够减少文档索引的大小，这样可以提高性能。标准化的词也不能总是符合语言学意义，并且总是依赖于应用所在的环境。
 
@@ -134,7 +134,7 @@ stop words 是一个很普遍并且在每个文档中几乎都能出现的的词
  Simple Dictionary, Synonym Dictionary, Thesaurus Dictionary, Ispell Dictionary, Snowball Dictionary  
 这里不再详细介绍了。
 
-## 6. 全文检索的测试和调试
+## 7. 全文检索的测试和调试
 
 #### ts_debug函数用来调试全文检索的
 这个函数显示的是文档的每个词条通过基本词典的分析和处理的信息。这个函数返回的信息为：  
