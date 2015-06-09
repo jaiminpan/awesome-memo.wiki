@@ -200,3 +200,14 @@ ts_parse函数分析文档并且返回一串记录，每一个解析后的词都
 	     1 | a
 	    12 |
 	     1 | number
+
+
+## 7. gist 和 gin的索引类型(GiST and GIN Index Types)
+
+这两种索引都能用在提高全文检索的速度，注意全文检索不一定非要使用索引，但是万一当一个字段被固定规律搜索时，使用索引将会有很好的效果。
+
+	CREATE INDEX name ON table USING gist(column);
+创建索引 gist 索引字段的类型可以是 tsvector 或者 tsquery.
+ 
+	CREATE INDEX name ON table USING gin(column);
+创建索引 gin 索引字段的类型必须是 tsvector;
