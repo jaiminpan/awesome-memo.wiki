@@ -1,5 +1,5 @@
 # Postgres
-
+[[PostgreSQL全文检索|PostgreSQL全文检索1]]  
 [[PostgreSQL运行在CentOS时需要修改的操作系统配置|postgres_config]]
 
 ## Postgre-XC
