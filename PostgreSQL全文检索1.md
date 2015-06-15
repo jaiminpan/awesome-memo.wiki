@@ -1,5 +1,5 @@
 # PostgreSQL全文检索
-从PostgreSQL 8.3自带支持全文检索功能，在之前的版本中需要安装配置tsearch2才能使用。
+从PostgreSQL 8.3自带支持全文检索功能（[原文](http://www.blogjava.net/agun/archive/2008/04/23/195086.html)），在之前的版本中需要安装配置tsearch2才能使用。
 * [[PostgreSQL全文检索1|PostgreSQL全文检索1]]
 * [[PostgreSQL全文检索2|PostgreSQL全文检索2]]
 
