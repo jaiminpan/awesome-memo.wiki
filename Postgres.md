@@ -1,6 +1,8 @@
 # Postgres
+[[PostgreSQL的控制文件|PostgreSQL的控制文件]]  
 [[PostgreSQL全文检索|PostgreSQL全文检索1]]  
 [[PostgreSQL运行在CentOS时需要修改的操作系统配置|postgres_config]]
+
 
 ## Postgre-XC
 * [Postgres-XC Old Website](http://sourceforge.net/projects/postgres-xc/)
