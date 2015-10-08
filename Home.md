@@ -9,8 +9,9 @@ As the title
 ## DBMS
 * [PostgreSQL](wiki/Postgres), [InfoBright](wiki/InfoBrightIntro), [SQL Server](wiki/SQLServer)
 
-## NoSQL
- [Redis Note](wiki/Redis)
+## Other
+* [Redis Note](wiki/Redis)
+* [Kafka Note](wiki/kafka)
 
 ### Tools
 * [Git](wiki/Git)
