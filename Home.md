@@ -7,15 +7,15 @@ As the title
 * jaimin.pan@gmail.com
 
 ## DBMS
-* [PostgreSQL](wiki/Postgres), [InfoBright](wiki/InfoBrightIntro), [SQL Server](wiki/SQLServer)
+* [[PostgreSQL|Postgres]], [[InfoBright|InfoBrightIntro]], [[SQL Server|SQLServer]]
 
 ## Other
-* [Redis Note](wiki/Redis)
-* [Kafka Note](wiki/kafka)
+* [[Redis Note|Redis]]
+* [[Kafka Note|kafka]]
 
 ### Tools
-* [Git](wiki/Git)
+* [[Git|Git]]
 
 ### Misc
-[Reference](wiki/薪酬体系)
-[Remark](wiki/remark)
+[[Reference|薪酬体系]]
+[[Remark|remark]]
