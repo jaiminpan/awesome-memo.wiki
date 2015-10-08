@@ -151,7 +151,3 @@ replica.lag.time.max.ms=10000
 　　这样做的好处是，可以批量的通知leadership的变化，从而使得选举过程成本更低，尤其对大量的partition而言。如果controller失败了，幸存的所有broker都会尝试在Zookeeper中创建/controller->{this broker id}，如果创建成功（只可能有一个创建成功），则该broker会成为controller，若创建不成功，则该broker会等待新controller的命令。
   ![image](https://cloud.githubusercontent.com/assets/1400297/10357585/4ae0e1ce-6db6-11e5-9084-f56f79c1ac07.png)
 
-#### Consumer group
-　　（本节所有描述都是基于consumer hight level API而非low level API）。
-　　每一个consumer实例都属于一个consumer group，每一条消息只会被同一个consumer group里的一个consumer实例消费。（不同consumer group可以同时消费同一条消息）
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357590/667bb1ac-6db6-11e5-98c4-ddd7a0b554e3.png)
