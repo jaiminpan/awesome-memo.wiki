@@ -13,9 +13,12 @@ As the title
 * [[Redis Note|Redis]]
 * [[Kafka Note|kafka]]
 
-### Tools
+## Programming Language
+* [[Python|Python学习]]
+
+## Tools
 * [[Git|Git]]
 
-### Misc
+## Misc
 [[Reference|薪酬体系]]
 [[Remark|remark]]
