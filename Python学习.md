@@ -4,7 +4,7 @@
 
 ### 书籍推荐
 * **无编程基础**  
-《head first python》
+《head first python》  
 [与孩子一起学编程](http://book.douban.com/subject/5338024/)
 * **有编程基础**  
 [简明 Python 教程](http://woodpecker.org.cn/abyteofpython_cn/chinese/index.html)
