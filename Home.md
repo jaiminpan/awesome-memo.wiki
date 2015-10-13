@@ -18,6 +18,7 @@ As the title
 
 ## Tools
 * [[Git|Git]]
+* [[Putty|putty设置]]
 
 ## Misc
 [[Reference|薪酬体系]]
