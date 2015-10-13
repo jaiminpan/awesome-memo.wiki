@@ -45,3 +45,6 @@ bin/kafka-console-producer.sh --brokelist 192.168.40.134:9092 --topic mykafka
 ```
 bin/kafka-console-consumer.sh --zookeeper 192.168.40.133:2181 --topic mykafka --from-beginning
 ```
+
+### 注意事项
+`config/server.properties ` 中的 `host.name` 如果没有显示指定，在consumer使用的时候会报 kafka.common.FailedPayloadsError 错误
