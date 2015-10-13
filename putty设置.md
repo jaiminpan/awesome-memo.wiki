@@ -4,5 +4,5 @@
 
   ![image](https://cloud.githubusercontent.com/assets/1400297/10452717/5488e3da-71d9-11e5-86a5-71c1212b9337.png)  
 
-[igvit-light](https://github.com/jaiminpan/MYWIKI/blob/master/putty/igvit-light.reg)
-[igvita-desert](https://github.com/jaiminpan/MYWIKI/blob/master/putty/igvita-desert.reg)
+* [igvit-light](https://github.com/jaiminpan/MYWIKI/blob/master/putty/igvit-light.reg)
+* [igvita-desert](https://github.com/jaiminpan/MYWIKI/blob/master/putty/igvita-desert.reg)
