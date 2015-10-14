@@ -1,6 +1,11 @@
 ## Putty
-
+**官网:** [地址1](http://www.chiark.greenend.org.uk/~sgtatham/putty/)  [地址2](http://www.putty.org/)
+**维基:** [PuTTY](https://zh.wikipedia.org/wiki/PuTTY)
 [Putty 主题颜色设置](https://www.igvita.com/2008/04/14/custom-putty-color-themes/)
+
+### Putty Connection Manager
+**官网:**: [地址](http://puttycm.free.fr/)(可能需要翻墙)
+**下载地址** [来自Stack Overflow](http://stackoverflow.com/questions/8520506/putty-connection-manager-download)
 
 #### Customizing color schemes in PuTTY
 
