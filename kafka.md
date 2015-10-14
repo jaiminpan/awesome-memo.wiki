@@ -1,7 +1,8 @@
 # Kafka
 * [[深度解析1|Kafka深度解析1]]   
 * [[深度解析2|Kafka深度解析2]]   
-* [[深度解析3|Kafka深度解析3]]   
+* [[深度解析3|Kafka深度解析3]]  
+* [Kafka 设计与原理](http://www.aliog.com/73210.html) 
 * [[简单安装|kafka简单安装]]
 
 ## Benchmark
