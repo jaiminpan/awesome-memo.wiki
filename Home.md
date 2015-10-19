@@ -12,6 +12,7 @@ As the title
 ## Other
 * [[Redis Note|Redis]]
 * [[Kafka Note|kafka]]
+* [[Web相关|Web相关]]
 
 ## Programming Language
 * [[Python|Python学习]]
