@@ -2,10 +2,16 @@
 ## Elastic Search
 [官网下载](https://www.elastic.co/downloads/elasticsearch)
 
-[简单入门](http://www.oschina.net/translate/elasticsearch-getting-started?cmp)
-
 ### plugin
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
 
 ### Misc
 [ElasticSearch权威指南](http://es.xiaoleilu.com/)
+[ELKstack 中文指南](http://kibana.logstash.es/)
+
+### 参考
+[简单入门](http://www.oschina.net/translate/elasticsearch-getting-started?cmp)  
+http://www.nosqldb.cn/1368777378160.html  
+http://www.vpsee.com/2014/05/install-and-play-with-elasticsearch/  
+http://danqingdani.blog.163.com/blog/static/1860941952015315104819711/  
+http://wsgzao.github.io/post/elk/  
