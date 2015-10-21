@@ -9,8 +9,8 @@
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
 
 ### Misc
-[ElasticSearch权威指南](http://es.xiaoleilu.com/)
-[ELKstack 中文指南](http://kibana.logstash.es/)
+[ElasticSearch权威指南](http://es.xiaoleilu.com/)  
+[ELKstack 中文指南](http://kibana.logstash.es/)  
 
 ### 参考
 [简单入门](http://www.oschina.net/translate/elasticsearch-getting-started?cmp)  
