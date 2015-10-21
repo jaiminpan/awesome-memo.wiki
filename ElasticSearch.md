@@ -2,6 +2,9 @@
 ## Elastic Search
 [官网下载](https://www.elastic.co/downloads/elasticsearch)
 
+###全文检索
+[中文](http://blog.csdn.net/dm_vincent/article/details/41693125)
+
 ### plugin
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
 
