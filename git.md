@@ -14,3 +14,4 @@ SourceTree最大问题是不能按目录来查看文件和Log。
 ## 其他
 * [关于git-rebase](http://blog.yorkxin.org/posts/2011/07/29/git-rebase/)
 * [git项目合作提交流程](http://iissnan.com/progit/html/zh/ch5_0.html)
+* 分支策略： [参考1](http://www.ruanyifeng.com/blog/2012/07/git.html) [参考2](http://www.oschina.net/translate/a-successful-git-branching-model) 
