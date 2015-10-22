@@ -5,6 +5,7 @@
 ### 全文检索
 [官网的中文翻译](http://blog.csdn.net/dm_vincent/article/details/41693125)  
 [中文检索插件mmseg](https://github.com/medcl/elasticsearch-analysis-mmseg)  
+[参考](http://blog.csdn.net/laigood/article/details/7795115)
 
 ### plugin
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
