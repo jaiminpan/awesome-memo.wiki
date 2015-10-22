@@ -9,7 +9,7 @@
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
 
 ### Misc
-[ElasticSearch权威指南](http://es.xiaoleilu.com/)  
+[ElasticSearch权威指南](http://es.xiaoleilu.com/) [地址2](https://www.gitbook.com/book/looly/elasticsearch-the-definitive-guide-cn/details)  
 [ELKstack 中文指南](http://kibana.logstash.es/)  
 
 ### 参考
