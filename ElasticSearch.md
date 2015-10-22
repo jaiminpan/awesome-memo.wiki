@@ -11,6 +11,7 @@
 ### Misc
 [ElasticSearch权威指南](http://es.xiaoleilu.com/) [地址2](https://www.gitbook.com/book/looly/elasticsearch-the-definitive-guide-cn/details)  
 [ELKstack 中文指南](http://kibana.logstash.es/)  
+[搜索引擎选型调研文档](http://www.cnblogs.com/chowmin/articles/4629220.html)  
 
 ### 参考
 [简单入门](http://www.oschina.net/translate/elasticsearch-getting-started?cmp)  
