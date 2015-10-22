@@ -2,8 +2,9 @@
 ## Elastic Search
 [官网下载](https://www.elastic.co/downloads/elasticsearch)
 
-###全文检索
-[中文](http://blog.csdn.net/dm_vincent/article/details/41693125)
+### 全文检索
+[官网的中文翻译](http://blog.csdn.net/dm_vincent/article/details/41693125)
+[中文检索插件mmseg](https://github.com/medcl/elasticsearch-analysis-mmseg)
 
 ### plugin
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
