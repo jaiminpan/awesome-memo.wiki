@@ -14,6 +14,7 @@
 [搜索引擎选型调研文档](http://www.cnblogs.com/chowmin/articles/4629220.html)  
 
 ### 参考
+[一个专注Elastic的博客](http://www.searchtech.pro/)  
 [简单入门](http://www.oschina.net/translate/elasticsearch-getting-started?cmp)  
 http://www.nosqldb.cn/1368777378160.html  
 http://www.vpsee.com/2014/05/install-and-play-with-elasticsearch/  
