@@ -7,6 +7,10 @@
 [中文检索插件mmseg](https://github.com/medcl/elasticsearch-analysis-mmseg)  
 [参考](http://blog.csdn.net/laigood/article/details/7795115)
 
+### 词库
+[sougou词库转换到mmseg](https://github.com/archerhu/scel2mmseg)  
+[coreseek sougou词库转换](https://github.com/mawenbao/coreseek-scripts)  
+
 ### plugin
 [elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
 
