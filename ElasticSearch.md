@@ -7,19 +7,19 @@
 [中文检索插件mmseg](https://github.com/medcl/elasticsearch-analysis-mmseg)  
 [参考](http://blog.csdn.net/laigood/article/details/7795115)
 
-### 词库
+## plugin
+[elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
+
+## 词库
 [sougou词库转换到mmseg](https://github.com/archerhu/scel2mmseg)  
 [coreseek sougou词库转换](https://github.com/mawenbao/coreseek-scripts)  
 
-### plugin
-[elasticsearch-head](http://mobz.github.io/elasticsearch-head/)
-
-### Misc
+## Misc
 [ElasticSearch权威指南](http://es.xiaoleilu.com/) [地址2](https://www.gitbook.com/book/looly/elasticsearch-the-definitive-guide-cn/details)  
 [ELKstack 中文指南](http://kibana.logstash.es/)  
 [搜索引擎选型调研文档](http://www.cnblogs.com/chowmin/articles/4629220.html)  
 
-### 参考
+## 参考
 [一个专注Elastic的博客](http://www.searchtech.pro/)  
 [简单入门](http://www.oschina.net/translate/elasticsearch-getting-started?cmp)  
 http://www.nosqldb.cn/1368777378160.html  
