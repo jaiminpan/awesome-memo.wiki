@@ -18,6 +18,7 @@
 [ElasticSearch权威指南](http://es.xiaoleilu.com/) [地址2](https://www.gitbook.com/book/looly/elasticsearch-the-definitive-guide-cn/details)  
 [ELKstack 中文指南](http://kibana.logstash.es/)  
 [搜索引擎选型调研文档](http://www.cnblogs.com/chowmin/articles/4629220.html)  
+[[elastic简单命令|elastic简单命令]]  
 
 ## 参考
 [一个专注Elastic的博客](http://www.searchtech.pro/)  
