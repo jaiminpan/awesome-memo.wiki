@@ -8,6 +8,7 @@ As the title
 
 ## DBMS
 * [[PostgreSQL|Postgres]], [[InfoBright|InfoBrightIntro]], [[SQL Server|SQLServer]]
+* [phoenixdb/Scidb](https://bitbucket.org/phoenixdb/phoenixdb/wiki/Home)
 
 ## Other
 * [[Redis Note|Redis]]
