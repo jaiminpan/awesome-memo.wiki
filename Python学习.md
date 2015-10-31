@@ -10,6 +10,6 @@
 [简明 Python 教程](http://woodpecker.org.cn/abyteofpython_cn/chinese/index.html) ([地址2](http://itlab.idcquan.com/linux/manual/Python_chinese/))  
 [Dive Into Python](http://woodpecker.org.cn/diveintopython/)
 
-### scrapy爬虫框架
-[http://scrapy.org/](http://scrapy.org/)  
+## scrapy爬虫框架
+[官网http://scrapy.org/](http://scrapy.org/)  
 [中文教程](http://scrapy-chs.readthedocs.org/zh_CN/0.24/intro/tutorial.html)  
