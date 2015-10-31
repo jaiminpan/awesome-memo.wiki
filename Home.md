@@ -25,9 +25,9 @@ As the title
 * [[sublime|sublime]]
 
 ## Misc
-[[Reference|薪酬体系]]
+[[Reference|薪酬体系]]  
 [[Remark|remark]]
 
 #### Background Color
-Green RGB: 199, 237, 204
-Yellow 255, 250, 230
+Green RGB: 199, 237, 204  
+Yellow 255, 250, 230  
