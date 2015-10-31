@@ -22,6 +22,7 @@ As the title
 ## Tools
 * [[Git|Git]]
 * [[Putty|putty设置]]
+* [[sublime|sublime]]
 
 ## Misc
 [[Reference|薪酬体系]]
