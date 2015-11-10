@@ -1,5 +1,6 @@
 # Postgres
 * [[PostgreSQL的控制文件|PostgreSQL的控制文件]]  
+* [[Postgres配置文件优项|Postgres配置文件优项]]
 * [[PostgreSQL全文检索|PostgreSQL全文检索1]]  
 * [[PostgreSQL运行在CentOS时需要修改的操作系统配置|postgres_config]]
 * [following-a-select-statement-through-postgres-internals](http://patshaughnessy.net/2014/10/13/following-a-select-statement-through-postgres-internals)
