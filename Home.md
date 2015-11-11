@@ -15,6 +15,7 @@ As the title
 * [[Kafka Note|kafka]]
 * [[Web相关|Web相关]]
 * [[ELK|ElasticSearch]]  
+* [[Madlib Note|Madlib]]
 
 ## Programming Language
 * [[Python|Python学习]]
