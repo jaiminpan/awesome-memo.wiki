@@ -6,6 +6,11 @@
 * [following-a-select-statement-through-postgres-internals](http://patshaughnessy.net/2014/10/13/following-a-select-statement-through-postgres-internals)
 * [programming with python](http://www.slideshare.net/petereisentraut/programming-with-python-and-postgresql)
 
+## Postgres
+### License
+[[License Extension|pg_license]]
+
+
 ## Postgre-XC
 * [Postgres-XC Old Website](http://sourceforge.net/projects/postgres-xc/)
 * [Postgres-XC Now](https://github.com/postgres-x2)
