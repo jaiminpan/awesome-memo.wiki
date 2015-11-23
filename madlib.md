@@ -1,3 +1,7 @@
+## 简介
+MADlib能干什么呢？看一张图就明白了，以下取自  
+http://user2014.stat.ucla.edu/files/PivotalR_user2014/userR2014_PivotalR.pdf  
+![image](http://img0.ph.126.net/E5_7o65CX5PuARDsnpzsIw==/6608453010539504343.png)  
 
 ## Madlib 支持的算法
 
