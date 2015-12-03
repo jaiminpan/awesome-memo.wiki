@@ -13,3 +13,6 @@
 ## scrapy爬虫框架
 [官网http://scrapy.org/](http://scrapy.org/)  
 [中文教程](http://scrapy-chs.readthedocs.org/zh_CN/0.24/intro/tutorial.html)  
+
+## 数据分析工具
+[[python数据分析工具|python数据分析工具]]
