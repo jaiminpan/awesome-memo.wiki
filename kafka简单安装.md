@@ -37,7 +37,7 @@ bin/kafka-topics.sh --describe --zookeeper 192.168.40.132:2181
 bin/kafka-console-producer.sh --broker-list 192.168.40.134:9092 --topic mykafka
 23423
 ^C
-bin/kafka-console-producer.sh --broke-list 192.168.40.134:9092 --topic mykafka
+bin/kafka-console-producer.sh --broker-list 192.168.40.134:9092 --topic mykafka
 4533
 ```
 
