@@ -26,7 +26,7 @@ bin/kafka-topics.sh --list --zookeeper localhost:2181
 
 查看详细信息：
 ```
-bin/kafktopics.sh --describe --zookeeper 192.168.40.132:2181
+bin/kafka-topics.sh --describe --zookeeper 192.168.40.132:2181
 
   Topic:mykafka	PartitionCount:1	ReplicationFactor:3	Configs:
   Topic: mykafka	Partition: 0	Leader: 133	Replicas: 133,134,132	Isr: 134
@@ -37,7 +37,7 @@ bin/kafktopics.sh --describe --zookeeper 192.168.40.132:2181
 bin/kafka-console-producer.sh --broker-list 192.168.40.134:9092 --topic mykafka
 23423
 ^C
-bin/kafka-console-producer.sh --brokelist 192.168.40.134:9092 --topic mykafka
+bin/kafka-console-producer.sh --broke-list 192.168.40.134:9092 --topic mykafka
 4533
 ```
 
