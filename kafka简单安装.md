@@ -6,8 +6,8 @@ kafka下载：https://www.apache.org/
 tar zxvf kafka_2.10-0.8.1.tgz
 
 修改每台服务器的config/server.properties  
-broker.id：  唯一，填数字，本文中分别为132/133/134
-host.name：唯一，填服务器IP
+broker.id：  唯一，填数字，本文中分别为132/133/134  
+host.name：唯一，填服务器IP  
 ```
 zookeeper.connect=192.168.40.134:2181,192.168.40.132:2181,192.168.40.133:2181
 ```
