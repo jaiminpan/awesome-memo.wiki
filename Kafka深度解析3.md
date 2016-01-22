@@ -1,33 +1,33 @@
 ## Consumer group
-　　（本节所有描述都是基于consumer hight level API而非low level API）。
-　　每一个consumer实例都属于一个consumer group，每一条消息只会被同一个consumer group里的一个consumer实例消费。（不同consumer group可以同时消费同一条消息）
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357590/667bb1ac-6db6-11e5-98c4-ddd7a0b554e3.png)
+　　（本节所有描述都是基于consumer hight level API而非low level API）  
+　　每一个consumer实例都属于一个consumer group，每一条消息只会被同一个consumer group里的一个consumer实例消费。（不同consumer group可以同时消费同一条消息）  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357590/667bb1ac-6db6-11e5-98c4-ddd7a0b554e3.png)  
   
 　　很多传统的message queue都会在消息被消费完后将消息删除，一方面避免重复消费，另一方面可以保证queue的长度比较少，提高效率。而如上文所将，Kafka并不删除已消费的消息，为了实现传统message queue消息只被消费一次的语义，Kafka保证保证同一个consumer group里只有一个consumer会消费一条消息。与传统message queue不同的是，Kafka还允许不同consumer group同时消费同一条消息，这一特性可以为消息的多元化处理提供了支持。实际上，Kafka的设计理念之一就是同时提供离线处理和实时处理。根据这一特性，可以使用Storm这种实时流处理系统对消息进行实时在线处理，同时使用Hadoop这种批处理系统进行离线处理，还可以同时将数据实时备份到另一个数据中心，只需要保证这三个操作所使用的consumer在不同的consumer group即可。下图展示了Kafka在Linkedin的一种简化部署。
 
   ![image](https://cloud.githubusercontent.com/assets/1400297/10357613/ad4f0af2-6db6-11e5-83aa-2dd007a68a3d.png)  
-　　为了更清晰展示Kafka consumer group的特性，笔者作了一项测试。创建一个topic (名为topic1)，创建一个属于group1的consumer实例，并创建三个属于group2的consumer实例，然后通过producer向topic1发送key分别为1，2，3r的消息。结果发现属于group1的consumer收到了所有的这三条消息，同时group2中的3个consumer分别收到了key为1，2，3的消息。如下图所示。
+　　为了更清晰展示Kafka consumer group的特性，笔者作了一项测试。创建一个topic (名为topic1)，创建一个属于group1的consumer实例，并创建三个属于group2的consumer实例，然后通过producer向topic1发送key分别为1，2，3r的消息。结果发现属于group1的consumer收到了所有的这三条消息，同时group2中的3个consumer分别收到了key为1，2，3的消息。如下图所示。  
   ![image](https://cloud.githubusercontent.com/assets/1400297/10357620/c3e423b0-6db6-11e5-831d-f0d1d9663791.png)
 
-## onsumer Rebalance
+## Consumer Rebalance
 
-　　（本节所讲述内容均基于Kafka consumer high level API）
-　　Kafka保证同一consumer group中只有一个consumer会消费某条消息，实际上，Kafka保证的是稳定状态下每一个consumer实例只会消费某一个或多个特定partition的数据，而某个partition的数据只会被某一个特定的consumer实例所消费。这样设计的劣势是无法让同一个consumer group里的consumer均匀消费数据，优势是每个consumer不用都跟大量的broker通信，减少通信开销，同时也降低了分配难度，实现也更简单。另外，因为同一个partition里的数据是有序的，这种设计可以保证每个partition里的数据也是有序被消费。
-　　如果某consumer group中consumer数量少于partition数量，则至少有一个consumer会消费多个partition的数据，如果consumer的数量与partition数量相同，则正好一个consumer消费一个partition的数据，而如果consumer的数量多于partition的数量时，会有部分consumer无法消费该topic下任何一条消息。
-　　如下例所示，如果topic1有0，1，2共三个partition，当group1只有一个consumer(名为consumer1)时，该 consumer可消费这3个partition的所有数据。
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357641/005c2aae-6db7-11e5-8dfa-acf747ee29ef.png)
-　　增加一个consumer(consumer2)后，其中一个consumer（consumer1）可消费2个partition的数据，另外一个consumer(consumer2)可消费另外一个partition的数据。
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357653/158f7c82-6db7-11e5-9ccc-201ce4079dc5.png)
-　　再增加一个consumer(consumer3)后，每个consumer可消费一个partition的数据。consumer1消费partition0，consumer2消费partition1，consumer3消费partition2
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357666/3a0de3fa-6db7-11e5-9f3a-686e843236ac.png)
-　　再增加一个consumer（consumer4）后，其中3个consumer可分别消费一个partition的数据，另外一个consumer（consumer4）不能消费topic1任何数据。
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357668/40b18f40-6db7-11e5-805a-b168e06b777d.png)
-　　此时关闭consumer1，剩下的consumer可分别消费一个partition的数据。
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357677/709c2a26-6db7-11e5-99c2-d8f0649d53a4.png)
-　　接着关闭consumer2，剩下的consumer3可消费2个partition，consumer4可消费1个partition。
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357679/759dbaa8-6db7-11e5-8c8a-3c604249ab22.png)
-　  再关闭consumer3，剩下的consumer4可同时消费topic1的3个partition。
-  ![image](https://cloud.githubusercontent.com/assets/1400297/10357689/8daa49fe-6db7-11e5-8341-c1c156b85a11.png)
+　　（本节所讲述内容均基于Kafka consumer high level API）  
+　　Kafka保证同一consumer group中只有一个consumer会消费某条消息，实际上，Kafka保证的是稳定状态下每一个consumer实例只会消费某一个或多个特定partition的数据，而某个partition的数据只会被某一个特定的consumer实例所消费。这样设计的劣势是无法让同一个consumer group里的consumer均匀消费数据，优势是每个consumer不用都跟大量的broker通信，减少通信开销，同时也降低了分配难度，实现也更简单。另外，因为同一个partition里的数据是有序的，这种设计可以保证每个partition里的数据也是有序被消费。  
+　　如果某consumer group中consumer数量少于partition数量，则至少有一个consumer会消费多个partition的数据，如果consumer的数量与partition数量相同，则正好一个consumer消费一个partition的数据，而如果consumer的数量多于partition的数量时，会有部分consumer无法消费该topic下任何一条消息。  
+　　如下例所示，如果topic1有0，1，2共三个partition，当group1只有一个consumer(名为consumer1)时，该 consumer可消费这3个partition的所有数据。  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357641/005c2aae-6db7-11e5-8dfa-acf747ee29ef.png)  
+　　增加一个consumer(consumer2)后，其中一个consumer（consumer1）可消费2个partition的数据，另外一个consumer(consumer2)可消费另外一个partition的数据。  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357653/158f7c82-6db7-11e5-9ccc-201ce4079dc5.png)  
+　　再增加一个consumer(consumer3)后，每个consumer可消费一个partition的数据。consumer1消费partition0，consumer2消费partition1，consumer3消费partition2  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357666/3a0de3fa-6db7-11e5-9f3a-686e843236ac.png)  
+　　再增加一个consumer（consumer4）后，其中3个consumer可分别消费一个partition的数据，另外一个consumer（consumer4）不能消费topic1任何数据。  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357668/40b18f40-6db7-11e5-805a-b168e06b777d.png)  
+　　此时关闭consumer1，剩下的consumer可分别消费一个partition的数据。  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357677/709c2a26-6db7-11e5-99c2-d8f0649d53a4.png)  
+　　接着关闭consumer2，剩下的consumer3可消费2个partition，consumer4可消费1个partition。  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357679/759dbaa8-6db7-11e5-8c8a-3c604249ab22.png)  
+　  再关闭consumer3，剩下的consumer4可同时消费topic1的3个partition。  
+  ![image](https://cloud.githubusercontent.com/assets/1400297/10357689/8daa49fe-6db7-11e5-8341-c1c156b85a11.png)  
 
 　　consumer rebalance算法如下： 　　
 
