@@ -17,9 +17,6 @@ As the title
 * [[ELK|ElasticSearch]]  
 * [[Madlib Note|Madlib]]
 
-## Programming Language
-* [[Python|Python学习]]
-
 ## Tools
 * [[Git|Git]]
 * [[Putty|putty设置]]
